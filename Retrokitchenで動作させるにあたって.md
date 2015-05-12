@@ -11,14 +11,10 @@
 * 5: frame-pointer
 * 6: code-pointer
  - <0:19>  アドレス
-* 7: cons-header
-* 8: function-header
- - <30:31> GC用タグ
-* 9: frame-header
+* 7: frame-header
  - <0:19>  親のアドレス
  - <20:29> 使用ワード数(自身を含む)
- - <30:31> GC用タグ
-* 10-14: 知らん
+* 8-14: reserved
 * 15: don't care
 
 ## レジスタの割り当て
